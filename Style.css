@@ -1,0 +1,14 @@
+head,body{
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+    margin: 20px;
+}
+#Array {
+    color: rgb(76, 0, 255);
+}
+#Even {
+    color: rgb(255, 0, 110);
+}
+h2{
+    text-decoration: underline;
+}
